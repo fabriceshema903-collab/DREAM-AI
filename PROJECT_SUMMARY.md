@@ -1,0 +1,3 @@
+DREAM AI is an artificial intelligence project designed to help students discover scholarships, university programmes, competitions, internships, and other educational opportunities. It uses AI and online search technologies to identify opportunities that match students' academic backgrounds, interests, qualifications, and future ambitions. The platform also aims to provide personalized educational guidance, helping students make informed decisions and prepare for their futures. DREAM AI is built using HTML, CSS, JavaScript, Node.js, and the Gemini AI API. Its mission is to make educational opportunities easier to access and help students turn their dreams into achievements.
+
+DREAM AI — Discover. Develop. Achieve.
